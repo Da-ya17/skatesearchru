@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="icon/1.png">
+    <title>skateSearchRU</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>skaTeSearchRU</h1>
+        <p class="subtitle">Поиск скейт площадок в городах России</p>
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Введите название города..." autocomplete="off">
+            <button id="searchBtn">Поиск</button>
+        </div>
+        <div id="results" class="results"></div>
+        <div id="loading" class="loading hidden">Загрузка...</div>
+        <div id="error" class="error hidden"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
